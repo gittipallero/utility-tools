@@ -1,0 +1,110 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-text-primary, #1a1a2e);
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary, #4a4a68);
+  margin-bottom: 2rem;
+}
+
+.converterGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+/* Error Display */
+.error {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: var(--color-error-bg, #fef2f2);
+  border: 1px solid var(--color-error-border, #fecaca);
+  border-radius: 8px;
+  color: var(--color-error-text, #dc2626);
+  font-size: 0.875rem;
+}
+
+/* File Info */
+.fileInfo {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--color-surface, #f8f9fc);
+  border: 1px solid var(--color-border, #e2e4e9);
+  border-radius: 8px;
+  font-size: 0.875rem;
+}
+
+.fileName {
+  font-weight: 600;
+  color: var(--color-text-primary, #1a1a2e);
+}
+
+.fileSize {
+  color: var(--color-text-secondary, #4a4a68);
+  margin-left: 0.5rem;
+}
+
+.fileSizeWarning {
+  display: block;
+  margin-top: 0.5rem;
+  color: var(--color-warning-text, #92400e);
+  font-size: 0.8125rem;
+}
+
+/* Copy Feedback */
+.copyFeedback {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  padding: 0.75rem 1.25rem;
+  background: var(--color-text-primary, #1a1a2e);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: fadeInUp 0.2s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .converterGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+}
