@@ -1,0 +1,114 @@
+.container {
+  margin-bottom: 1rem;
+}
+
+.dropZone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  border: 2px dashed var(--color-border, #e2e4e9);
+  border-radius: 8px;
+  background: var(--color-surface, #f8f9fc);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.dropZone:hover {
+  border-color: var(--color-primary, #4f46e5);
+  background: var(--color-surface-hover, #eef0f5);
+}
+
+.dropZone.dragging {
+  border-color: var(--color-primary, #4f46e5);
+  background: rgba(79, 70, 229, 0.05);
+  border-style: solid;
+}
+
+.dropZone.hasFile {
+  border-style: solid;
+  background: var(--color-surface-alt, #f1f3f9);
+}
+
+.fileInput {
+  display: none;
+}
+
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-text-muted, #9ca3af);
+}
+
+.icon {
+  font-size: 1.5rem;
+}
+
+.text {
+  font-size: 0.875rem;
+}
+
+.fileInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.fileName {
+  flex: 1;
+  font-weight: 600;
+  color: var(--color-text-primary, #1a1a2e);
+  font-size: 0.875rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fileSize {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary, #4a4a68);
+}
+
+.clearButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  font-size: 0.75rem;
+  color: var(--color-text-muted, #9ca3af);
+  background: transparent;
+  border: 1px solid var(--color-border, #e2e4e9);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.clearButton:hover {
+  color: var(--color-error-text, #dc2626);
+  border-color: var(--color-error, #dc2626);
+  background: var(--color-error-bg, #fef2f2);
+}
+
+.warning {
+  margin-top: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.8125rem;
+  color: var(--color-warning-text, #92400e);
+  background: var(--color-warning-bg, #fef3c7);
+  border-radius: 6px;
+}
+
+@media (max-width: 640px) {
+  .dropZone {
+    padding: 1rem;
+  }
+
+  .text {
+    text-align: center;
+  }
+}

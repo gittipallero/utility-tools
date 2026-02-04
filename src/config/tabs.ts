@@ -1,6 +1,7 @@
 import type { TabRegistry } from '../types'
 import { EpochConverter } from '../pages/utilities/EpochConverter/EpochConverter'
 import { JwtConverter } from '../pages/utilities/JwtConverter/JwtConverter'
+import { Base64Converter } from '../pages/utilities/Base64Converter'
 
 /**
  * Tab registry configuration.
@@ -20,7 +21,12 @@ export const tabRegistry: TabRegistry = {
       path: '/utility/jwt-converter',
       component: JwtConverter,
     },
-    // Add more utilities here as they are developed
+    {
+      id: 'base64-converter',
+      label: 'Base64',
+      path: '/utility/base64-converter',
+      component: Base64Converter,
+    },
   ],
   defaultTabId: 'epoch-converter',
 }
