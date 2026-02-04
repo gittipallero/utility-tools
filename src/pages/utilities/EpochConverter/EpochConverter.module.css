@@ -1,0 +1,231 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-text-primary, #1a1a2e);
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary, #4a4a68);
+  margin-bottom: 2rem;
+}
+
+/* Section styles */
+.section {
+  background: var(--color-surface, #f8f9fc);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid var(--color-border, #e2e4e9);
+  margin-bottom: 1.5rem;
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text-primary, #1a1a2e);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--color-border, #e2e4e9);
+}
+
+/* Input group styles */
+.inputGroup {
+  margin-bottom: 1rem;
+}
+
+.label {
+  display: block;
+  font-weight: 500;
+  color: var(--color-text-primary, #1a1a2e);
+  margin-bottom: 0.5rem;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
+  border: 1px solid var(--color-border, #e2e4e9);
+  border-radius: 8px;
+  background: var(--color-background, #ffffff);
+  color: var(--color-text-primary, #1a1a2e);
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-accent, #6366f1);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.input::placeholder {
+  color: var(--color-text-muted, #9ca3af);
+}
+
+/* Format indicator */
+.formatIndicator {
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.detectedFormat {
+  color: var(--color-text-secondary, #4a4a68);
+  background: var(--color-background, #ffffff);
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  border: 1px solid var(--color-border, #e2e4e9);
+}
+
+.formatSelector {
+  padding: 0.75rem;
+  background: var(--color-warning-bg, #fef3c7);
+  border: 1px solid var(--color-warning-border, #fcd34d);
+  border-radius: 8px;
+}
+
+.formatLabel {
+  display: block;
+  font-weight: 500;
+  color: var(--color-warning-text, #92400e);
+  margin-bottom: 0.5rem;
+}
+
+/* Radio group styles */
+.radioGroup {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.radioLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  color: var(--color-text-primary, #1a1a2e);
+}
+
+.radioLabel input[type='radio'] {
+  cursor: pointer;
+  accent-color: var(--color-accent, #6366f1);
+}
+
+/* Timezone selector */
+.timezoneSelector {
+  margin-bottom: 1rem;
+}
+
+.timezoneLabel {
+  display: block;
+  font-weight: 500;
+  color: var(--color-text-primary, #1a1a2e);
+  margin-bottom: 0.5rem;
+}
+
+/* Results display */
+.results {
+  margin-top: 1.5rem;
+}
+
+.resultBlock {
+  background: var(--color-background, #ffffff);
+  border: 1px solid var(--color-border, #e2e4e9);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.resultBlock:last-child {
+  margin-bottom: 0;
+}
+
+.resultTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-accent, #6366f1);
+  margin-bottom: 0.75rem;
+}
+
+.resultRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  align-items: baseline;
+}
+
+.resultRow:last-child {
+  margin-bottom: 0;
+}
+
+.resultLabel {
+  font-weight: 500;
+  color: var(--color-text-secondary, #4a4a68);
+  min-width: 80px;
+}
+
+.resultValue {
+  color: var(--color-text-primary, #1a1a2e);
+  word-break: break-all;
+}
+
+code.resultValue {
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
+  background: var(--color-surface, #f8f9fc);
+  padding: 0.125rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+/* Error display */
+.error {
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: var(--color-error-bg, #fef2f2);
+  border: 1px solid var(--color-error-border, #fecaca);
+  border-radius: 8px;
+  color: var(--color-error-text, #dc2626);
+  font-size: 0.875rem;
+}
+
+/* Responsive styles */
+@media (max-width: 640px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+
+  .section {
+    padding: 1rem;
+  }
+
+  .radioGroup {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .resultRow {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .resultLabel {
+    min-width: auto;
+  }
+}

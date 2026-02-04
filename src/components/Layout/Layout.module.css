@@ -1,0 +1,32 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--color-background, #ffffff);
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--color-surface, #f8f9fc);
+}
+
+.main {
+  flex: 1;
+  padding: 1.5rem;
+}
+
+/* Responsive styles (US4) */
+@media (max-width: 640px) {
+  .main {
+    padding: 1rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .main {
+    padding: 2rem;
+  }
+}
+

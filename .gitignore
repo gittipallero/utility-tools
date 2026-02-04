@@ -1,0 +1,5 @@
+.cursor/
+.env
+tsconfig.tsbuildinfo
+dist/
+node_modules/

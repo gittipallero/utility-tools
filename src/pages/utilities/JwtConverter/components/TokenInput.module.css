@@ -1,0 +1,77 @@
+.container {
+  margin-bottom: 1.5rem;
+}
+
+.labelRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.label {
+  font-weight: 500;
+  color: var(--color-text-primary, #1a1a2e);
+}
+
+.tryExampleButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.375rem 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--color-accent, #6366f1);
+  background: transparent;
+  border: 1px solid var(--color-accent, #6366f1);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.tryExampleButton:hover {
+  background: var(--color-accent, #6366f1);
+  color: #ffffff;
+}
+
+.tryExampleButton:active {
+  transform: scale(0.98);
+}
+
+.textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
+  line-height: 1.5;
+  border: 1px solid var(--color-border, #e2e4e9);
+  border-radius: 8px;
+  background: var(--color-background, #ffffff);
+  color: var(--color-text-primary, #1a1a2e);
+  resize: vertical;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: var(--color-accent, #6366f1);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.textarea::placeholder {
+  color: var(--color-text-muted, #9ca3af);
+  font-family: inherit;
+}
+
+@media (max-width: 640px) {
+  .labelRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .tryExampleButton {
+    align-self: flex-end;
+  }
+}
+
